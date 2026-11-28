@@ -1,14 +1,14 @@
-name: Paper Trading Bot
+name: Paper Trading Bot - AGGRESSIVE
 
 on:
   schedule:
-    - cron: '*/15 * * * *'  # Every 15 minutes
+    - cron: '*/5 * * * *'  # Every 5 minutes for fast quant
   workflow_dispatch:  # Manual trigger
 
 jobs:
   paper-trading:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
 
     steps:
       - uses: actions/checkout@v4
@@ -29,9 +29,9 @@ jobs:
           path: .
         continue-on-error: true
 
-      - name: Run paper trading cycle
+      - name: Run paper trading cycle (AGGRESSIVE)
         run: |
-          python run_single_cycle.py
+          python run_single_cycle.py config_aggressive.yaml
 
       - name: Upload state artifact
         uses: actions/upload-artifact@v4
@@ -46,7 +46,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add paper_trading_state.json paper_trading.log || true
-          git commit -m "Update paper trading state [skip ci]" || echo "No changes to commit"
+          git commit -m "Update aggressive paper trading state [skip ci]" || echo "No changes to commit"
           git push || echo "Push failed (may need PAT for write access)"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

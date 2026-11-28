@@ -1,0 +1,74 @@
+# AGGRESSIVE QUANT CONFIG - More trades, faster turnover
+# WARNING: Higher trade frequency, but likely lower win rate / profit factor
+# Test thoroughly before using real capital
+
+backtest:
+  end_date: '2026-11-28'
+  initial_capital: 100000
+  start_date: '2026-01-01'
+data:
+  base_asset: XRP
+  contract_type: PERPETUAL
+  quote_asset: USDT
+  source: binance
+  symbol: XRPUSDT
+execution:
+  candle_buffer_size: 5000
+  price_precision: 4
+  size_precision: 0
+logging:
+  level: INFO
+  log_file: logs/backtest.log
+  log_pnl: true
+  log_signals: true
+  log_trades: true
+position:
+  entry_type: market
+  limit_offset_bps: 5
+  partial_tp_levels:
+  - pct: 0.5
+    rr: 0.5   # Quick scalp at 0.5R
+  - pct: 0.3
+    rr: 1.0
+  - pct: 0.2
+    rr: 1.5
+  trailing_stop:
+    activate_at_rr: 0.8   # Trail earlier
+    trail_atr_mult: 1.0   # Tighter trail
+risk:
+  cooldown_after_loss_min: 5    # 5 min cooldown (was 30)
+  max_daily_loss_pct: 0.08      # 8% daily limit (was 5%)
+  max_open_positions: 1
+  max_position_size_usd: 10000
+  max_total_exposure_usd: 50000
+  risk_per_trade_pct: 0.025     # 2.5% risk (was 2%)
+  stop_loss_atr_mult: 1.5       # TIGHT stops (was 3.0) - faster exits
+  take_profit_rr: 1.5           # Lower target (was 2.0)
+simulation:
+  default_leverage: 10
+  funding_rate_bps_daily: 3
+  maker_fee_bps: 2
+  max_leverage: 10
+  slippage_bps: 3               # Slightly higher for fast execution
+  taker_fee_bps: 5
+strategy:
+  max_divergence_bars: 30       # Shorter lookback (was 50)
+  min_divergence_bars: 2        # Allow tighter pivots (was 3)
+  min_signal_strength: WEAK     # Allow WEAK signals (was MODERATE)
+  oi_change_threshold: 0.001    # 0.1% OI change (was 0.3%)
+  oi_lookback: 5000
+  price_change_threshold: 0.0008 # 0.08% price change (was 0.15%)
+  price_lookback: 5000
+  require_rsi_confirmation: false
+  require_volume_confirmation: false
+  rsi_overbought: 75
+  rsi_oversold: 25
+  rsi_period: 14
+  trade_bearish_divergence: true
+  trade_bullish_divergence: true   # ENABLE LONGS TOO
+  trade_hidden_divergence: false
+  volume_spike_threshold: 1.2
+timeframes:
+- 1m
+- 5m
+- 15m
