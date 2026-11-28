@@ -1,0 +1,70 @@
+backtest:
+  end_date: '2026-11-28'
+  initial_capital: 100000
+  start_date: '2026-01-01'
+data:
+  base_asset: XRP
+  contract_type: PERPETUAL
+  quote_asset: USDT
+  source: binance
+  symbol: XRPUSDT
+execution:
+  candle_buffer_size: 5000
+  price_precision: 4
+  size_precision: 0
+logging:
+  level: INFO
+  log_file: logs/backtest.log
+  log_pnl: true
+  log_signals: true
+  log_trades: true
+position:
+  entry_type: market
+  limit_offset_bps: 5
+  partial_tp_levels:
+  - pct: 0.3
+    rr: 1.0
+  - pct: 0.3
+    rr: 2.0
+  - pct: 0.4
+    rr: 3.0
+  trailing_stop:
+    activate_at_rr: 1.5
+    trail_atr_mult: 1.5
+risk:
+  cooldown_after_loss_min: 30
+  max_daily_loss_pct: 0.05
+  max_open_positions: 1
+  max_position_size_usd: 10000
+  max_total_exposure_usd: 50000
+  risk_per_trade_pct: 0.02
+  stop_loss_atr_mult: 3.0
+  take_profit_rr: 2.0
+simulation:
+  default_leverage: 10
+  funding_rate_bps_daily: 3
+  maker_fee_bps: 2
+  max_leverage: 10
+  slippage_bps: 2
+  taker_fee_bps: 5
+strategy:
+  max_divergence_bars: 50
+  min_divergence_bars: 3
+  min_signal_strength: MODERATE
+  oi_change_threshold: 0.003
+  oi_lookback: 100000
+  price_change_threshold: 0.0015
+  price_lookback: 100000
+  require_rsi_confirmation: false
+  require_volume_confirmation: false
+  rsi_overbought: 70
+  rsi_oversold: 30
+  rsi_period: 14
+  trade_bearish_divergence: true
+  trade_bullish_divergence: false
+  trade_hidden_divergence: false
+  volume_spike_threshold: 1.5
+timeframes:
+- 5m
+- 15m
+- 1h

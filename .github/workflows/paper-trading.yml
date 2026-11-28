@@ -1,0 +1,52 @@
+name: Paper Trading Bot
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'  # Every 15 minutes
+  workflow_dispatch:  # Manual trigger
+
+jobs:
+  paper-trading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Download previous state
+        uses: actions/download-artifact@v4
+        with:
+          name: paper-trading-state
+          path: .
+        continue-on-error: true
+
+      - name: Run paper trading cycle
+        run: |
+          python run_single_cycle.py
+
+      - name: Upload state artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: paper-trading-state
+          path: paper_trading_state.json
+          retention-days: 30
+
+      - name: Commit state update
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paper_trading_state.json paper_trading.log || true
+          git commit -m "Update paper trading state [skip ci]" || echo "No changes to commit"
+          git push || echo "Push failed (may need PAT for write access)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

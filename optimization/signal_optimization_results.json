@@ -1,0 +1,823 @@
+[
+  {
+    "name": "Bearish only",
+    "params": {
+      "trade_bullish": false,
+      "trade_bearish": true
+    },
+    "total_signals": 187,
+    "bullish": 0,
+    "bearish": 187,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 67,
+        "bullish": 0,
+        "bearish": 67,
+        "avg_strength": 1.2388059701492538,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 47,
+        "bullish": 0,
+        "bearish": 47,
+        "avg_strength": 1.425531914893617,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 35,
+        "bullish": 0,
+        "bearish": 35,
+        "avg_strength": 1.4285714285714286,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 38,
+        "bullish": 0,
+        "bearish": 38,
+        "avg_strength": 1.2894736842105263,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Combo 2 (loose + bearish)",
+    "params": {
+      "oi_change_thresh": 0.003,
+      "price_change_thresh": 0.0015,
+      "trade_bullish": false,
+      "trade_bearish": true,
+      "min_strength": "MODERATE"
+    },
+    "total_signals": 167,
+    "bullish": 0,
+    "bearish": 167,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 51,
+        "bullish": 0,
+        "bearish": 51,
+        "avg_strength": 2.0784313725490198,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 46,
+        "bullish": 0,
+        "bearish": 46,
+        "avg_strength": 2.130434782608696,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 42,
+        "bullish": 0,
+        "bearish": 42,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 28,
+        "bullish": 0,
+        "bearish": 28,
+        "avg_strength": 2.142857142857143,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Combo 1 (tight + RSI + bearish)",
+    "params": {
+      "oi_change_thresh": 0.005,
+      "price_change_thresh": 0.001,
+      "require_rsi": true,
+      "trade_bullish": false,
+      "trade_bearish": true,
+      "min_strength": "MODERATE"
+    },
+    "total_signals": 73,
+    "bullish": 0,
+    "bearish": 73,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 20,
+        "bullish": 0,
+        "bearish": 20,
+        "avg_strength": 2.05,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 20,
+        "bullish": 0,
+        "bearish": 20,
+        "avg_strength": 2.1,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 18,
+        "bullish": 0,
+        "bearish": 18,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 15,
+        "bullish": 0,
+        "bearish": 15,
+        "avg_strength": 2.066666666666667,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Combo 3 (tight + vol + bearish)",
+    "params": {
+      "oi_change_thresh": 0.005,
+      "price_change_thresh": 0.001,
+      "require_vol": true,
+      "trade_bullish": false,
+      "trade_bearish": true,
+      "min_strength": "MODERATE"
+    },
+    "total_signals": 73,
+    "bullish": 0,
+    "bearish": 73,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 20,
+        "bullish": 0,
+        "bearish": 20,
+        "avg_strength": 2.05,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 20,
+        "bullish": 0,
+        "bearish": 20,
+        "avg_strength": 2.1,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 18,
+        "bullish": 0,
+        "bearish": 18,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 15,
+        "bullish": 0,
+        "bearish": 15,
+        "avg_strength": 2.066666666666667,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Combo 4 (very tight)",
+    "params": {
+      "oi_change_thresh": 0.008,
+      "price_change_thresh": 0.003,
+      "min_div_bars": 5,
+      "max_div_bars": 30,
+      "trade_bullish": false,
+      "trade_bearish": true,
+      "min_strength": "MODERATE"
+    },
+    "total_signals": 7,
+    "bullish": 0,
+    "bearish": 7,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 3,
+        "bullish": 0,
+        "bearish": 3,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 1,
+        "bullish": 0,
+        "bearish": 1,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 2,
+        "bullish": 0,
+        "bearish": 2,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 1,
+        "bullish": 0,
+        "bearish": 1,
+        "avg_strength": 2.0,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "OI=0.003",
+    "params": {
+      "oi_change_thresh": 0.003
+    },
+    "total_signals": 1406,
+    "bullish": 846,
+    "bearish": 560,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 433,
+        "bullish": 248,
+        "bearish": 185,
+        "avg_strength": 1.4849884526558892,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 350,
+        "bullish": 214,
+        "bearish": 136,
+        "avg_strength": 1.54,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 341,
+        "bullish": 208,
+        "bearish": 133,
+        "avg_strength": 1.5161290322580645,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 282,
+        "bullish": 176,
+        "bearish": 106,
+        "avg_strength": 1.4574468085106382,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Price=0.001",
+    "params": {
+      "price_change_thresh": 0.001
+    },
+    "total_signals": 612,
+    "bullish": 377,
+    "bearish": 235,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 179,
+        "bullish": 102,
+        "bearish": 77,
+        "avg_strength": 1.4972067039106145,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 154,
+        "bullish": 90,
+        "bearish": 64,
+        "avg_strength": 1.5324675324675325,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 140,
+        "bullish": 93,
+        "bearish": 47,
+        "avg_strength": 1.5785714285714285,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 139,
+        "bullish": 92,
+        "bearish": 47,
+        "avg_strength": 1.5107913669064748,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "MaxDiv=30",
+    "params": {
+      "max_div_bars": 30
+    },
+    "total_signals": 532,
+    "bullish": 346,
+    "bearish": 186,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 162,
+        "bullish": 96,
+        "bearish": 66,
+        "avg_strength": 1.5432098765432098,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 126,
+        "bullish": 79,
+        "bearish": 47,
+        "avg_strength": 1.619047619047619,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 119,
+        "bullish": 84,
+        "bearish": 35,
+        "avg_strength": 1.6470588235294117,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 125,
+        "bullish": 87,
+        "bearish": 38,
+        "avg_strength": 1.552,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Baseline",
+    "params": {},
+    "total_signals": 539,
+    "bullish": 352,
+    "bearish": 187,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 163,
+        "bullish": 96,
+        "bearish": 67,
+        "avg_strength": 1.539877300613497,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 128,
+        "bullish": 81,
+        "bearish": 47,
+        "avg_strength": 1.6171875,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 120,
+        "bullish": 85,
+        "bearish": 35,
+        "avg_strength": 1.65,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 128,
+        "bullish": 90,
+        "bearish": 38,
+        "avg_strength": 1.5390625,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "RSI confirm",
+    "params": {
+      "require_rsi": true
+    },
+    "total_signals": 539,
+    "bullish": 352,
+    "bearish": 187,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 163,
+        "bullish": 96,
+        "bearish": 67,
+        "avg_strength": 1.6012269938650308,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 128,
+        "bullish": 81,
+        "bearish": 47,
+        "avg_strength": 1.671875,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 120,
+        "bullish": 85,
+        "bearish": 35,
+        "avg_strength": 1.7083333333333333,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 128,
+        "bullish": 90,
+        "bearish": 38,
+        "avg_strength": 1.609375,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Vol confirm",
+    "params": {
+      "require_vol": true
+    },
+    "total_signals": 539,
+    "bullish": 352,
+    "bearish": 187,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 163,
+        "bullish": 96,
+        "bearish": 67,
+        "avg_strength": 1.6012269938650308,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 128,
+        "bullish": 81,
+        "bearish": 47,
+        "avg_strength": 1.671875,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 120,
+        "bullish": 85,
+        "bearish": 35,
+        "avg_strength": 1.7083333333333333,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 128,
+        "bullish": 90,
+        "bearish": 38,
+        "avg_strength": 1.609375,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Both confirm",
+    "params": {
+      "require_rsi": true,
+      "require_vol": true
+    },
+    "total_signals": 539,
+    "bullish": 352,
+    "bearish": 187,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 163,
+        "bullish": 96,
+        "bearish": 67,
+        "avg_strength": 1.7607361963190185,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 128,
+        "bullish": 81,
+        "bearish": 47,
+        "avg_strength": 1.7890625,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 120,
+        "bullish": 85,
+        "bearish": 35,
+        "avg_strength": 1.8833333333333333,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 128,
+        "bullish": 90,
+        "bearish": 38,
+        "avg_strength": 1.734375,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "MinDiv=5",
+    "params": {
+      "min_div_bars": 5
+    },
+    "total_signals": 516,
+    "bullish": 338,
+    "bearish": 178,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 154,
+        "bullish": 91,
+        "bearish": 63,
+        "avg_strength": 1.5454545454545454,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 124,
+        "bullish": 79,
+        "bearish": 45,
+        "avg_strength": 1.6290322580645162,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 117,
+        "bullish": 83,
+        "bearish": 34,
+        "avg_strength": 1.6324786324786325,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 121,
+        "bullish": 85,
+        "bearish": 36,
+        "avg_strength": 1.5454545454545454,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "OI=0.01",
+    "params": {
+      "oi_change_thresh": 0.01
+    },
+    "total_signals": 52,
+    "bullish": 35,
+    "bearish": 17,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 19,
+        "bullish": 9,
+        "bearish": 10,
+        "avg_strength": 1.5789473684210527,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 13,
+        "bullish": 11,
+        "bearish": 2,
+        "avg_strength": 1.5384615384615385,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 8,
+        "bullish": 7,
+        "bearish": 1,
+        "avg_strength": 1.875,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 12,
+        "bullish": 8,
+        "bearish": 4,
+        "avg_strength": 1.6666666666666667,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "OI=0.008",
+    "params": {
+      "oi_change_thresh": 0.008
+    },
+    "total_signals": 144,
+    "bullish": 101,
+    "bearish": 43,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 44,
+        "bullish": 24,
+        "bearish": 20,
+        "avg_strength": 1.4545454545454546,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 35,
+        "bullish": 27,
+        "bearish": 8,
+        "avg_strength": 1.6857142857142857,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 28,
+        "bullish": 22,
+        "bearish": 6,
+        "avg_strength": 1.8214285714285714,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 37,
+        "bullish": 28,
+        "bearish": 9,
+        "avg_strength": 1.5675675675675675,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "MinDiv=10",
+    "params": {
+      "min_div_bars": 10
+    },
+    "total_signals": 305,
+    "bullish": 215,
+    "bearish": 90,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 82,
+        "bullish": 56,
+        "bearish": 26,
+        "avg_strength": 1.5975609756097562,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 73,
+        "bullish": 49,
+        "bearish": 24,
+        "avg_strength": 1.6164383561643836,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 77,
+        "bullish": 58,
+        "bearish": 19,
+        "avg_strength": 1.6753246753246753,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 73,
+        "bullish": 52,
+        "bearish": 21,
+        "avg_strength": 1.5890410958904109,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Price=0.003",
+    "params": {
+      "price_change_thresh": 0.003
+    },
+    "total_signals": 378,
+    "bullish": 279,
+    "bearish": 99,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 123,
+        "bullish": 82,
+        "bearish": 41,
+        "avg_strength": 1.6178861788617886,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 85,
+        "bullish": 61,
+        "bearish": 24,
+        "avg_strength": 1.7411764705882353,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 78,
+        "bullish": 65,
+        "bearish": 13,
+        "avg_strength": 1.8205128205128205,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 92,
+        "bullish": 71,
+        "bearish": 21,
+        "avg_strength": 1.673913043478261,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "MODERATE+",
+    "params": {
+      "min_strength": "MODERATE"
+    },
+    "total_signals": 262,
+    "bullish": 204,
+    "bearish": 58,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 75,
+        "bullish": 60,
+        "bearish": 15,
+        "avg_strength": 2.1733333333333333,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 67,
+        "bullish": 49,
+        "bearish": 18,
+        "avg_strength": 2.1791044776119404,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 64,
+        "bullish": 49,
+        "bearish": 15,
+        "avg_strength": 2.21875,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 56,
+        "bullish": 46,
+        "bearish": 10,
+        "avg_strength": 2.232142857142857,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "STRONG+",
+    "params": {
+      "min_strength": "STRONG"
+    },
+    "total_signals": 52,
+    "bullish": 48,
+    "bearish": 4,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 13,
+        "bullish": 12,
+        "bearish": 1,
+        "avg_strength": 3.0,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 12,
+        "bullish": 10,
+        "bearish": 2,
+        "avg_strength": 3.0,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 14,
+        "bullish": 14,
+        "bearish": 0,
+        "avg_strength": 3.0,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 13,
+        "bullish": 12,
+        "bearish": 1,
+        "avg_strength": 3.0,
+        "avg_rr": 2.0
+      }
+    }
+  },
+  {
+    "name": "Bullish only",
+    "params": {
+      "trade_bullish": true,
+      "trade_bearish": false
+    },
+    "total_signals": 352,
+    "bullish": 352,
+    "bearish": 0,
+    "avg_rr": 2.0,
+    "quarters": {
+      "Q1": {
+        "total_signals": 96,
+        "bullish": 96,
+        "bearish": 0,
+        "avg_strength": 1.75,
+        "avg_rr": 2.0
+      },
+      "Q2": {
+        "total_signals": 81,
+        "bullish": 81,
+        "bearish": 0,
+        "avg_strength": 1.728395061728395,
+        "avg_rr": 2.0
+      },
+      "Q3": {
+        "total_signals": 85,
+        "bullish": 85,
+        "bearish": 0,
+        "avg_strength": 1.7411764705882353,
+        "avg_rr": 2.0
+      },
+      "Q4": {
+        "total_signals": 90,
+        "bullish": 90,
+        "bearish": 0,
+        "avg_strength": 1.6444444444444444,
+        "avg_rr": 2.0
+      }
+    }
+  }
+]
