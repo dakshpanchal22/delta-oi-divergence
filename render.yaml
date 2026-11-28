@@ -1,0 +1,17 @@
+# Render.com configuration for 24/7 paper trading
+# Deploy: Connect GitHub repo to Render, it will auto-detect this file
+
+services:
+  - type: worker
+    name: paper-trading-bot
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free  # Use "starter" ($7/mo) for always-on, free tier sleeps after 15min inactivity
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: TZ
+        value: "Asia/Kolkata"
+
+# For always-on, change plan to "starter" and add:
+#    autoDeploy: true

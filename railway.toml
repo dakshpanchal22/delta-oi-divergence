@@ -1,0 +1,14 @@
+# Railway.app configuration for 24/7 paper trading
+# Deploy: railway up
+
+[build]
+builder = "docker"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/"
+healthcheckTimeout = 300
+restartPolicyType = "always"
+
+# Environment variables (set in Railway dashboard)
+# PYTHONUNBUFFERED=1
